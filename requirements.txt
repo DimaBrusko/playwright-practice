@@ -1,0 +1,8 @@
+playwright==1.65.3
+pytest==9.2.0
+pytest-playwright==0.10.0
+# Фикстура base_url и опция --base-url. Без этого пакета pytest-playwright использует
+# свою замену, и pytest 9 печатает на ней предупреждение об устаревании.
+pytest-base-url==2.1.0
+# Параллельный запуск: pytest -n auto
+pytest-xdist==3.8.0

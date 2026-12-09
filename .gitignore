@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Артефакты прогонов: трейсы, скриншоты, видео
+test-results/
+*.png
+
+# Сохранённые сессии (storage_state) содержат cookies: не коммитим
+.auth/
+
+.idea/
+.vscode/
+.DS_Store
